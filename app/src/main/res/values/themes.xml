@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BrowseDotlocal" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+    </style>
+
+    <style name="Theme.BrowseDotLocal" parent="Base.Theme.BrowseDotLocal" />
+
+    <style name="Theme.BrowseDotLocal.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <style name="Theme.BrowseDotLocal.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>
