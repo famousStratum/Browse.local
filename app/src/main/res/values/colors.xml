@@ -4,4 +4,6 @@
     <color name="white">#FFFFFFFF</color>
     <color name="colorPrimary">#F44336</color>
     <color name="colorPrimaryDark">#FF5722</color>
+    <color name="colorFavoriteActive">#FFA000</color>
+    <color name="colorFavoriteInactive">#AAAAAA</color>
 </resources>

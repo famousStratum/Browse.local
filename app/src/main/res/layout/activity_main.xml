@@ -2,63 +2,63 @@
 <androidx.coordinatorlayout.widget.CoordinatorLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:fitsSystemWindows="true">
 
-    <!-- 1. Top Bar / App Header (AppBar/Toolbar) -->
+    <!-- 1. Toolbar -->
     <com.google.android.material.appbar.AppBarLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:theme="@style/Theme.BrowseDotLocal.AppBarOverlay">
+        android:layout_height="wrap_content">
 
         <androidx.appcompat.widget.Toolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            android:background="?attr/colorPrimary"
-            app:popupTheme="@style/Theme.BrowseDotLocal.PopupOverlay" />
-
+            app:titleTextColor="@android:color/white"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"/>
     </com.google.android.material.appbar.AppBarLayout>
 
-    <!-- 2. Main Content Area (Below the Toolbar) -->
-    <!-- Your existing RecyclerView and WebView content must be nested here -->
+    <!-- Content Area (Below Toolbar) -->
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         app:layout_behavior="@string/appbar_scrolling_view_behavior">
 
+        <!-- 2. List Container (SwipeRefreshLayout) -->
         <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
-            android:id="@+id/swipe_refresh_layout"
+            android:id="@+id/swipeRefreshLayout"
             android:layout_width="match_parent"
-            android:layout_height="match_parent">
+            android:layout_height="match_parent"
+            android:visibility="visible">
 
+            <!-- 3. RecyclerView -->
             <androidx.recyclerview.widget.RecyclerView
-                android:id="@+id/service_list_recyclerview"
+                android:id="@+id/recyclerView"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:padding="8dp"
-                android:visibility="visible" />
-
+                android:clipToPadding="false"/>
         </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+        <!-- 4. Web View (Starts HIDDEN, Overlays List when active) -->
         <WebView
-            android:id="@+id/main_webview"
+            android:id="@+id/webView"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:visibility="gone" />
+            android:visibility="gone"/>
 
     </FrameLayout>
 
-    <!-- 3. Floating Action Button for Manual Add -->
+    <!-- 5. Floating Action Button -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fab_add_manual"
+        android:id="@+id/fabAddManual"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
         android:layout_margin="16dp"
-        android:contentDescription="@string/add_service_manually"
-        android:src="@drawable/ic_add"
-        app:tint="@android:color/white" /> <!-- Ensure the icon is visible against the primary color -->
+        app:srcCompat="@android:drawable/ic_input_add"
+        app:tint="@android:color/white"
+        android:contentDescription="@string/add_service_manually"/>
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

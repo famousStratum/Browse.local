@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Browse .local</string>
+    <string name="app_name">Browse.Local</string>
     <string name="action_settings">Settings</string>
     <!-- Strings used for fragments for navigation -->
     <string name="first_fragment_label">First Fragment</string>
@@ -49,4 +49,9 @@
     <string name="service_name_placeholder">Service Name Placeholder</string>
     <string name="add_service_manually">Add Service Manually</string>
     <string name="icon">icon</string>
+    <string name="shortcut_icon_description">Add service shortcut</string>
+    <string name="locating_service">Locating service…</string>
+    <string name="shortcut_link_invalid">Shortcut link invalid.</string>
+    <string name="service_not_found_fallback">Service not found, using last known address.</string>
+    <string name="service_not_found_no_fallback">Service not found and no fallback URL available.</string>
 </resources>
