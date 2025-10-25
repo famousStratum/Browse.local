@@ -12,8 +12,12 @@ Feature:
 - Create a header for the webView displaying the currently viewed service
 - Dropdown list in the webView header for easy access to other discovered services.
 - Favorite indicator in the dropdown list
-- Hidden Egg http://browse.local/hiddenegg ?? Maybe if performed pull to refresh a specific number of times within a specific period. The hint would be a message changing based on the number of refreshes
+- Hidden Egg http://browse.local/hiddenegg ?? Maybe if performed pull to refresh a specific number of times within a specific period. The hint would be a message changing based on the number of refreshes.
+- Hidden egg game options:
+  - Connect 4
+  - Conectentration
+  - Early basic Android games?
 
 Question:
 
-- What happens if the ip address of a favorited service changes?
+- What happens if the ip address of a favorited service changes then we launch the service from a previously saved shortcut?
