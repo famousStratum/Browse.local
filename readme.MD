@@ -1,8 +1,19 @@
 Issue:
-Service list icon and Shortcut Icon is not fetched from favicon
-Shortcuts cannot be removed automatically, improve UX
+
+- Service list icon and Shortcut Icon is not fetched from favicon.
+- Shortcuts cannot be removed automatically.
+- Changing screen orientation reverts back to list view.
 
 Feature:
-About Section
-Change header font
-Hidden Egg http://browse.local/hiddenegg ??
+
+- Create/Add app logo
+- About Section
+- Change header font
+- Create a header for the webView displaying the currently viewed service
+- Dropdown list in the webView header for easy access to other discovered services.
+- Favorite indicator in the dropdown list
+- Hidden Egg http://browse.local/hiddenegg ?? Maybe if performed pull to refresh a specific number of times within a specific period. The hint would be a message changing based on the number of refreshes
+
+Question:
+
+- What happens if the ip address of a favorited service changes?
