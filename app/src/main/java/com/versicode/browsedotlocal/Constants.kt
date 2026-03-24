@@ -1,4 +1,4 @@
-package com.example.browsedotlocal
+package com.versicode.browsedotlocal
 
 // Constants for SharedPreferences (Shared between MainActivity and ShortcutActivity)
 const val PREFS_NAME = "BrowseDotLocalPrefs"

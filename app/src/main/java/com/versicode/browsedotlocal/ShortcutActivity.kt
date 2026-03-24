@@ -1,4 +1,4 @@
-package com.example.browsedotlocal
+package com.versicode.browsedotlocal
 
 import android.content.Intent
 import android.net.nsd.NsdManager
@@ -29,7 +29,7 @@ class ShortcutActivity : AppCompatActivity() {
         val serviceName = uri?.getQueryParameter("name")
 
         if (serviceName.isNullOrEmpty()) {
-            Toast.makeText(this, "Shortcut link invalid.", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, getString(R.string.shortcut_link_invalid), Toast.LENGTH_SHORT).show()
             launchMainActivityList()
             return
         }
@@ -108,7 +108,7 @@ class ShortcutActivity : AppCompatActivity() {
         }
     }
 
-    // --- Launch Helpers (omitted for brevity, unchanged) ---
+    // --- Launch Helpers ---
     private fun launchMainActivity(url: String) {
         val mainIntent = Intent(this, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
@@ -126,7 +126,7 @@ class ShortcutActivity : AppCompatActivity() {
         finish()
     }
 
-    // --- Persistence Mirroring (omitted for brevity, unchanged) ---
+    // --- Persistence Mirroring ---
     private fun loadOldUrl(serviceName: String): String {
         val prefs = getSharedPreferences(PREFS_NAME, MODE_PRIVATE)
         val set = prefs.getStringSet(FAVORITE_KEY, emptySet()) ?: emptySet()
@@ -176,7 +176,6 @@ class ShortcutActivity : AppCompatActivity() {
         }
 
         val textView = TextView(this).apply {
-            // FIX: Use string resource instead of hardcoded literal
             text = getString(R.string.locating_service)
             textSize = 18f
         }

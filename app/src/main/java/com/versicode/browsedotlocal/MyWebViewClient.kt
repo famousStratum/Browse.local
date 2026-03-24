@@ -1,4 +1,4 @@
-package com.example.browsedotlocal
+package com.versicode.browsedotlocal
 
 import android.content.ActivityNotFoundException
 import android.content.Context

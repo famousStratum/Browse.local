@@ -1,4 +1,4 @@
-package com.example.browsedotlocal
+package com.versicode.browsedotlocal
 
 import android.annotation.SuppressLint
 import android.content.Intent
@@ -216,7 +216,7 @@ class MainActivity : AppCompatActivity() {
         if (savedUrl != null && savedUrl != currentUrl) {
             Log.w(TAG, "IP Change detected for ${service.instanceName}. Updating saved URL.")
             saveFavoriteUrl(service.instanceName, currentUrl)
-            Toast.makeText(this, "Favorite ${service.instanceName} IP updated.", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, getString(R.string.favorite_ip_updated, service.instanceName), Toast.LENGTH_SHORT).show()
         }
     }
 
@@ -244,7 +244,7 @@ class MainActivity : AppCompatActivity() {
             // This specifically catches the "listener already in use" crash.
             Log.e(TAG, "Failed to start discovery: Listener already in use or illegal state. ${e.message}")
             // Inform the user that the restart failed
-            Toast.makeText(this, "Discovery failed to restart. Try again.", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, getString(R.string.discovery_restart_failed), Toast.LENGTH_SHORT).show()
         }
 
         // Update the UI
@@ -300,11 +300,11 @@ class MainActivity : AppCompatActivity() {
             requestPinShortcut(service)
         } else if (!service.isFavorite && wasFavorite) {
             Toast.makeText(this,
-                "Service removed from favorites. Please manually remove any associated Home Screen shortcut.",
+                getString(R.string.remove_favorite_shortcut_note),
                 Toast.LENGTH_LONG
             ).show()
         } else if (service.isFavorite && !service.isResolved) {
-            Toast.makeText(this, "Service will be added to favorites, but wait for resolution to create a shortcut.", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, getString(R.string.wait_for_resolution_favorite), Toast.LENGTH_LONG).show()
         }
     }
 
@@ -312,7 +312,7 @@ class MainActivity : AppCompatActivity() {
     @RequiresApi(Build.VERSION_CODES.N_MR1)
     private fun requestPinShortcut(service: ServiceData) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
-            Toast.makeText(this, "Shortcut pinning requires Android 8.0 (API 26) or higher.", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, getString(R.string.shortcut_pinning_api_warning), Toast.LENGTH_SHORT).show()
             return
         }
 
@@ -336,7 +336,7 @@ class MainActivity : AppCompatActivity() {
 
             shortcutManager.requestPinShortcut(pinShortcutInfo, null)
         } else {
-            Toast.makeText(this, "Shortcut pinning is not supported on this device.", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, getString(R.string.shortcut_pinning_not_supported), Toast.LENGTH_SHORT).show()
         }
     }
 

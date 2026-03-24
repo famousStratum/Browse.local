@@ -1,4 +1,4 @@
-package com.example.browsedotlocal
+package com.versicode.browsedotlocal
 
 import android.graphics.PorterDuff
 import android.view.LayoutInflater
@@ -16,7 +16,7 @@ class ServiceAdapter(
     private val serviceActionListener: (ServiceData) -> Unit
 ) : RecyclerView.Adapter<ServiceAdapter.ServiceViewHolder>() {
 
-    inner class ServiceViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
+    class ServiceViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         val iconImageView: ImageView = itemView.findViewById(R.id.service_favicon_image)
         val nameTextView: TextView = itemView.findViewById(R.id.service_name_text)
         val statusTextView: TextView = itemView.findViewById(R.id.service_status_text)
@@ -65,9 +65,9 @@ class ServiceAdapter(
                 clickListener(service.fullUrl)
             } else {
                 val message = if (!service.isResolved) {
-                    "Service not resolved yet. Please wait."
+                    context.getString(R.string.service_not_resolved)
                 } else {
-                    "Service details incomplete."
+                    context.getString(R.string.service_details_incomplete)
                 }
                 Toast.makeText(holder.itemView.context, message, Toast.LENGTH_SHORT).show()
             }

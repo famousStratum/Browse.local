@@ -1,3 +1,5 @@
+Recreate the project from scratch. Search for issues related to mDNS and RaspberryPi local services in Reddit for ideas.
+
 Issue:
 
 - Service list icon and Shortcut Icon is not fetched from favicon.
@@ -15,9 +17,9 @@ Feature:
 - Hidden Egg http://browse.local/hiddenegg ?? Maybe if performed pull to refresh a specific number of times within a specific period. The hint would be a message changing based on the number of refreshes.
 - Hidden egg game options:
   - Connect 4
-  - Conectentration
+  - Concentration
   - Early basic Android games?
 
 Question:
 
-- What happens if the ip address of a favorited service changes then we launch the service from a previously saved shortcut?
+- What happens if the ip address of a favourite service changes then we launch the service from a previously saved shortcut?

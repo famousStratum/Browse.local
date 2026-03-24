@@ -1,5 +1,5 @@
 // ServiceData.kt
-package com.example.browsedotlocal
+package com.versicode.browsedotlocal
 
 import android.graphics.Bitmap
 
