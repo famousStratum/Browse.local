@@ -1,5 +1,10 @@
 # Browse.local
 
+![Android API](https://img.shields.io/badge/API-24%2B-brightgreen.svg?style=flat)
+![License](https://img.shields.io/badge/License-GPLv3-blue.svg)
+![APK Size](https://img.shields.io/badge/APK%20Size-2.2%20MB-success)
+![Download Size](https://img.shields.io/badge/Download%20Size-1.2%20MB-success)
+
 Browse.local is an Android application designed to discover and browse local network services. It simplifies the process of finding and accessing web-based interfaces of devices on your local network (e.g., IoT devices, home servers, etc.).
 
 ## Features
@@ -13,7 +18,7 @@ Browse.local is an Android application designed to discover and browse local net
 
 ### Prerequisites
 
-- Android device or emulator running a supported Android version.
+- Android device or emulator running a supported Android version (API 24+).
 - Connection to a local network with discoverable services.
 
 ### Installation
@@ -30,4 +35,4 @@ Browse.local is an Android application designed to discover and browse local net
 
 ## License
 
-[Add License Information Here]
+This project is licensed under the GPL-3.0 License - see the [LICENSE](LICENSE) file for details.
